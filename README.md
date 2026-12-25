@@ -130,3 +130,7 @@ turn the hiding off and compare, run `hidden_prompter.pyw --capturable`.
 ## Where your script is saved
 
 Your script and settings are saved automatically in `%APPDATA%\HiddenPrompter\`.
+
+## License
+
+[MIT](LICENSE)
